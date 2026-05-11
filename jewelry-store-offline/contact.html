@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - Jewelry Store</title>
+  <link rel="stylesheet" href="assets/index-B0Ww7yMn.css">
+</head>
+<body>
+  <nav class="sticky top-0 z-50 bg-white border-b border-gray-200">
+    <div class="max-w-7xl mx-auto px-4 py-4 flex justify-between items-center">
+      <a href="index.html" class="text-2xl font-bold text-amber-700">Jewelry Store</a>
+      <div class="flex gap-8">
+        <a href="index.html" class="hover:text-amber-700">Home</a>
+        <a href="collections.html" class="hover:text-amber-700">Collections</a>
+        <a href="about.html" class="hover:text-amber-700">About</a>
+        <a href="contact.html" class="hover:text-amber-700">Contact</a>
+      </div>
+      <div class="flex gap-4">
+        <a href="cart.html"><span data-cart-count class="bg-amber-700 text-white text-xs rounded-full w-5 h-5 flex items-center justify-center">0</span></a>
+        <a href="wishlist.html"><span data-wishlist-count class="bg-amber-700 text-white text-xs rounded-full w-5 h-5 flex items-center justify-center">0</span></a>
+      </div>
+    </div>
+  </nav>
+  <main class="max-w-7xl mx-auto px-4 py-16">
+    <h1 class="text-4xl font-bold mb-8">Contact Us</h1>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+      <div>
+        <h2 class="text-2xl font-bold mb-6">Get in Touch</h2>
+        <form id="contactForm" class="space-y-4">
+          <input type="text" placeholder="Your Name" required class="w-full p-3 border rounded">
+          <input type="email" placeholder="Your Email" required class="w-full p-3 border rounded">
+          <input type="tel" placeholder="Phone Number" required class="w-full p-3 border rounded">
+          <input type="text" placeholder="Subject" required class="w-full p-3 border rounded">
+          <textarea placeholder="Message" rows="5" required class="w-full p-3 border rounded"></textarea>
+          <button type="submit" class="w-full bg-amber-700 text-white py-3 rounded font-bold hover:bg-amber-800">Send Message</button>
+        </form>
+      </div>
+      <div>
+        <h2 class="text-2xl font-bold mb-6">Contact Information</h2>
+        <div class="space-y-6">
+          <div>
+            <h3 class="font-bold mb-2">Phone</h3>
+            <p class="text-gray-700">1234567890</p>
+          </div>
+          <div>
+            <h3 class="font-bold mb-2">Email</h3>
+            <p class="text-gray-700">noemail@gmail.com</p>
+          </div>
+          <div>
+            <h3 class="font-bold mb-2">Address</h3>
+            <p class="text-gray-700">Mumbai, Maharashtra, India</p>
+          </div>
+          <div>
+            <h3 class="font-bold mb-2">Store Hours</h3>
+            <p class="text-gray-700">Monday - Friday: 10:00 AM - 6:00 PM</p>
+            <p class="text-gray-700">Saturday: 10:00 AM - 5:00 PM</p>
+            <p class="text-gray-700">Sunday: Closed</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+  <footer class="bg-black text-white mt-16 py-8">
+    <div class="max-w-7xl mx-auto px-4 text-center">
+      <p>&copy; 2024 Jewelry Store. All rights reserved.</p>
+    </div>
+  </footer>
+  <script>
+    document.getElementById('contactForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      alert('Thank you for your message! We will contact you soon.');
+      e.target.reset();
+    });
+  </script>
+  <script src="js/offline-store.js"></script>
+</body>
+</html>
